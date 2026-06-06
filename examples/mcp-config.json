@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "tracefunds": {
+      "command": "python",
+      "args": ["mcp_server.py"],
+      "env": {
+        "TRACEFUNDS_API_BASE": "https://tracefunds.app/api",
+        "TRACEFUNDS_API_KEY": "your_partner_api_key",
+        "BSC_RPC_URL": "https://bsc-dataseed.binance.org",
+        "TREASURY_ADDRESS": "0x9E9438f6BC1eBf8D4Eab254fe6042B3F81266A4B",
+        "USDC_CONTRACT": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d"
+      }
+    }
+  }
+}
